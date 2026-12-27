@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pcb" x1=".38" y1="0" x2=".5" y2="1">
+      <stop stop-color="#292a2b"/><stop offset=".045" stop-color="#1b1b1c"/>
+      <stop offset=".43" stop-color="#0e0e10"/><stop offset=".8" stop-color="#101012"/><stop offset="1" stop-color="#131416"/>
+    </linearGradient>
+    <pattern id="silk" width="2.05" height="2.05" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0H2.05" stroke="#fff" stroke-opacity=".026" stroke-width=".58"/>
+      <path d="M0 0V2.05" stroke="#000" stroke-opacity=".3" stroke-width=".46"/>
+    </pattern>
+    <pattern id="vias" width="13.35" height="13.35" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7.5" r=".83" fill="#424244"/><circle cx="7" cy="7" r=".83" fill="#060608"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="700" fill="url(#pcb)"/>
+  <rect width="400" height="700" fill="url(#silk)"/>
+  <path d="M3 262h8v410H3zM28 691h340v7H28zM390 295h7v387h-7z" fill="url(#vias)"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 88">
+  <defs>
+    <linearGradient id="casing" x2=".16" y2="1">
+      <stop stop-color="#ebebeb"/><stop offset=".035" stop-color="#c6c6c6"/><stop offset=".37" stop-color="#b2b2b1"/>
+      <stop offset=".7" stop-color="#909092"/><stop offset=".95" stop-color="#828283"/><stop offset="1" stop-color="#434344"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#161618"/><stop offset=".015" stop-color="#ddd"/><stop offset=".03" stop-color="#424244"/>
+      <stop offset=".055" stop-color="#ccc"/><stop offset=".09" stop-color="#fff"/><stop offset=".86" stop-color="#e4e4e3"/>
+      <stop offset=".95" stop-color="#fff"/><stop offset=".97" stop-color="#58585a"/><stop offset=".99" stop-color="#e9e9eb"/><stop offset="1" stop-color="#242426"/>
+    </linearGradient>
+    <linearGradient id="lip" x1=".47" y1="0" x2=".54" y2="1">
+      <stop stop-color="#fff"/><stop offset=".18" stop-color="#f7f7f7"/><stop offset=".45" stop-color="#777"/>
+      <stop offset=".77" stop-color="#313133"/><stop offset=".95" stop-color="#050506"/><stop offset="1" stop-color="#333336"/>
+    </linearGradient>
+    <linearGradient id="bearing" x2=".05" y2="1">
+      <stop stop-color="#57575a"/><stop offset=".15" stop-color="#fff"/><stop offset=".45" stop-color="#afafb0"/>
+      <stop offset=".55" stop-color="#78787a"/><stop offset=".63" stop-color="#0e0e0f"/><stop offset=".9" stop-color="#373738"/><stop offset="1" stop-color="#141416"/>
+    </linearGradient>
+    <radialGradient id="hole" cx=".28" cy=".2" r=".92">
+      <stop stop-color="#535356"/><stop offset=".6" stop-color="#202123"/><stop offset="1" stop-color="#060608"/>
+    </radialGradient>
+    <radialGradient id="shade">
+      <stop offset=".56" stop-opacity=".86"/><stop offset=".77" stop-opacity=".48"/><stop offset=".9" stop-opacity=".21"/><stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shine">
+      <stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="body" d="M3 5Q5 1 11 1h10l2 1.6h24L49 1h10q6 0 8 4v68q-1 2.6-6 2.6H9Q4 75.6 3 73Z"/>
+    <g id="rivet">
+      <circle r="6.1" fill="#d9d9d8"/>
+      <circle cy="-.2" r="5.65" fill="#080809"/>
+      <circle cy=".15" r="5" fill="url(#hole)"/>
+    </g>
+    <g id="tab"><path d="M13 77h10v9H13z" fill="#030306"/><path d="M13 83h10v2H13z" fill="url(#bearing)" opacity=".55"/></g>
+  </defs>
+  <use href="#tab"/><use href="#tab" x="17"/><use href="#tab" x="34"/>
+  <rect x="4" y="16" width="62" height="64" rx="4" fill="#080809"/>
+  <use href="#body" fill="url(#casing)"/>
+  <use href="#body" fill="none" stroke="url(#fold)" stroke-width="1.5"/>
+  <path d="M2.6 4v69M67.2 4v69" stroke="url(#lip)" stroke-width="1.3"/>
+  <path d="M5 5v67m60-66v66" stroke="#121214" opacity=".29" stroke-width="1"/>
+  <path d="M10 1h11l1.5 1.2h25L49 1h10" stroke="#fff" fill="none" stroke-width="1.4"/>
+  <circle cx="34.5" cy="36" r="32" fill="url(#shine)"/>
+  <ellipse cx="35" cy="45.7" rx="31.6" ry="33.2" fill="url(#shade)"/>
+  <use href="#rivet" x="14.6" y="10"/><use href="#rivet" x="55.3" y="66.7"/>
+  <circle cx="35" cy="38" r="26.2" fill="url(#lip)"/>
+  <circle cx="35" cy="38" r="24.8" fill="url(#bearing)" stroke="url(#lip)" stroke-width="1"/>
+  <circle cx="35" cy="38.4" r="23.3" fill="url(#lip)" stroke="url(#bearing)" stroke-width=".9"/>
+  <circle cx="35" cy="38.3" r="21.4" fill="#111114"/>
+  <circle cx="35" cy="38" r="20.5" fill="url(#casing)" stroke="url(#lip)" stroke-width="1.3"/>
+  <path d="M21 25a19 19 0 0 1 27.1-.6" stroke="#eee" stroke-width="1.5" opacity=".7" fill="none"/>
+</svg>

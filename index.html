@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PO-33 K.O! · Crumb practice sampler</title>
+<meta name="description" content="An unofficial PO-33 practice sampler. Sample, slice and sequence on your phone.">
+<meta name="theme-color" content="#151517">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/180.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="school.css">
+</head>
+<body>
+<main id="unit" aria-label="PO-33 K.O! practice sampler">
+  <div class="board">
+    <section id="panel" aria-label="Display">
+      <button id="learn" aria-label="Learn the PO-33" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 32 32"><use href="art/school.svg#book"/></svg>learn
+      </button>
+      <section id="coach" hidden tabindex="-1" aria-label="Practice instructions">
+        <div class="coach-bar">
+          <button id="leave" aria-label="Back to lessons"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><use href="art/school.svg#close"/></svg></button>
+          <div class="progress"><div id="fill"></div></div>
+          <span id="counter"></span>
+          <button id="hint" aria-label="Hint and one-finger mode"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><use href="art/school.svg#hint"/></svg></button>
+        </div>
+        <div id="task" role="status" aria-atomic="true">
+          <h2 id="instruction"></h2>
+          <p id="concept"></p>
+        </div>
+      </section>
+      <button id="menu" aria-label="Display. Open guide and settings" aria-haspopup="dialog" title="Guide and settings">
+        <svg id="lcd" aria-hidden="true" viewBox="0 0 342 137"></svg>
+      </button>
+      <div id="readout" class="sr-only"></div>
+      <div id="message" class="sr-only" role="status"></div>
+    </section>
+    <section id="deck" aria-label="Controls">
+      <svg class="silk alarm" aria-hidden="true" viewBox="-12 -13 24 24"><use href="art/legends.svg#alarm"/></svg>
+      <svg class="silk melodic" aria-hidden="true" viewBox="-8 -45 16 90"><use href="art/legends.svg#melodic"/></svg>
+      <svg class="silk drum" aria-hidden="true" viewBox="-8 -45 16 90"><use href="art/legends.svg#drum"/></svg>
+      <button class="key" data-key="sound" aria-label="Sound"></button>
+      <button class="key" data-key="pattern" aria-label="Pattern"></button>
+      <button class="key" data-key="tempo" aria-label="BPM and step multiplier"></button>
+      <div class="knob" id="knobA" role="slider" tabindex="0" aria-label="Knob A"><i></i></div>
+      <div class="knob" id="knobB" role="slider" tabindex="0" aria-label="Knob B"><i></i></div>
+      <button class="key" data-key="rec" aria-label="Record"></button>
+      <button class="key" data-key="fx" aria-label="FX"></button>
+      <button class="key" data-key="play" aria-label="Play"></button>
+      <button class="key" data-key="write" aria-label="Write"></button>
+    </section>
+  </div>
+</main>
+
+<dialog id="school" aria-label="Beat school"></dialog>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <header>
+    <h1 id="sheet-title">PO-33 K.O! <span>guide</span></h1>
+    <button id="close" autofocus>Done</button>
+  </header>
+  <button id="lessons" class="action">
+    <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><use href="art/school.svg#book"/></svg>
+    Beat school <span id="lessonCount"></span>
+    <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><use href="art/school.svg#next"/></svg>
+  </button>
+  <p>Crumb is an unofficial practice sampler. Your recordings and patterns stay on this device.</p>
+  <div id="actions">
+    <label class="action">Load audio into sound <span id="target"></span><input type="file" id="file" accept="audio/*"></label>
+  </div>
+  <h2>Sounds</h2>
+  <dl>
+    <dt>hold sound + pad</dt><dd>Pick a slot. 1–8 play a sample as notes, 9–16 cut it into 16 slices.</dd>
+    <dt>hold record + pad</dt><dd>Sample the mic into that slot until you let go.</dd>
+    <dt>hold record, press sound</dt><dd>Delete the current sound.</dd>
+    <dt>hold write + sound, press a pad</dt><dd>Copy the current sound there. From a sliced sound, press 9–16 and then a second pad to copy only the last slice you played.</dd>
+    <dt>press FX</dt><dd>Switch knobs A and B between tone, filter and trim.</dd>
+    <dt>turn a knob</dt><dd>Drag up or right to increase, down or left to decrease. A is the left knob, B is the right.</dd>
+  </dl>
+  <h2>Patterns</h2>
+  <dl>
+    <dt>hold pattern + pad</dt><dd>Pick a pattern. Keep holding and press more pads to chain up to 128.</dd>
+    <dt>press write</dt><dd>Turn write on or off. While on, pads are the 16 steps for the last note you played.</dd>
+    <dt>hold a step, press bpm</dt><dd>Repeat that step 2, 3, 4, 6 or 8 times.</dd>
+    <dt>hold write + pad, while playing</dt><dd>Record notes live, snapped to the steps.</dd>
+    <dt>hold write + turn a knob, while playing</dt><dd>Lock tone or filter moves into the steps.</dd>
+    <dt>hold write + pattern, press a pad</dt><dd>Copy the current pattern there.</dd>
+    <dt>hold record, press pattern</dt><dd>Clear the current pattern.</dd>
+  </dl>
+  <h2>Effects</h2>
+  <dl>
+    <dt>hold FX + pad, while playing</dt><dd>Punch in an effect. With write on, pads 1–15 save effects to the pattern and pad 16 clears them.</dd>
+  </dl>
+  <h2>Tempo and volume</h2>
+  <dl>
+    <dt>press bpm</dt><dd>Cycle 80, 120 and 140.</dd>
+    <dt>hold bpm + turn a knob</dt><dd>A is swing, B is tempo.</dd>
+    <dt>hold bpm + pad</dt><dd>Set the volume.</dd>
+  </dl>
+  <h2>Keyboard</h2>
+  <p>Use 1234, QWER, ASDF and ZXCV for the pads. Hold 7 for sound, 8 for pattern, 9 for bpm, 5 for record, T for FX and B for write. Space or G starts and stops playback.</p>
+  <button class="action" id="reset">Restore starter sounds and patterns</button>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
