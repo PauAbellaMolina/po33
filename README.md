@@ -1,14 +1,14 @@
 # PO-33
 
-<a href="https://po33.vercel.app/"><img src="docs/po33.jpg" width="480" alt="Open PO-33"></a>
+<a href="https://pauabella.com/vibecoding/po33/"><img src="docs/po33.jpg" width="480" alt="Open PO-33"></a>
 
 I really like teenage engineering pocket operators and I’ve wanted to buy a [PO-33](https://teenage.engineering/store/po-33) for a while. I built my own version over Christmas so I could start practicing on my phone.
 
-[try it here](https://po33.vercel.app/)
+[try it here](https://pauabella.com/vibecoding/po33/)
 
 I also vibecoded a Duolingo-style learning mode. You work through 16 short lessons using the same pads and knobs, with a quick quiz at the end of each one.
 
-[try it here](https://po33.vercel.app/#learn)
+[try it here](https://pauabella.com/vibecoding/po33/#learn)
 
 <details>
 <summary>Run locally</summary>
