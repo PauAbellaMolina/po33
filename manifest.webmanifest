@@ -1,6 +1,7 @@
 {
-  "name": "Crumb · PO-33 practice sampler",
-  "short_name": "Crumb",
+  "name": "PO-33",
+  "short_name": "PO-33",
+  "description": "An unofficial PO-33 practice sampler.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

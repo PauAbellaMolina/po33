@@ -1,4 +1,4 @@
-const CACHE = 'crumb-v6';
+const CACHE = 'po33-v7';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'lcd.js', 'engine.js', 'sounds.js', 'worklet.js',
   'course.js', 'progress.js', 'school-ui.js', 'school.js', 'school.css', 'art/gear.svg', 'art/school.svg',
   'art/board.svg', 'art/grain.svg', 'art/legends.svg', 'art/panel.svg',
@@ -10,7 +10,9 @@ self.addEventListener('install', (e) => {
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys()
-    .then((ks) => Promise.all(ks.filter((k) => k.startsWith('crumb-') && k !== CACHE).map((k) => caches.delete(k))))
+    .then((keys) => Promise.all(keys
+      .filter((key) => /^(?:po33|crumb)-v\d+$/.test(key) && key !== CACHE)
+      .map((key) => caches.delete(key))))
     .then(() => self.clients.claim()));
 });
 // Answer from cache so it opens offline. Bump CACHE to ship an update.
